@@ -1,0 +1,73 @@
+# =========================================================
+# Robots.txt — Aurelia Luxury Store
+# Generated: 2026-06-12
+# =========================================================
+
+# --- All crawlers ---
+User-agent: *
+Allow: /
+
+# Block private / server directories
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /uploads/
+Disallow: /install_db.php
+Disallow: /generate_sitemap.php
+Disallow: /database.sql
+
+# Block session-dependent pages from being indexed
+Disallow: /cart.php
+Disallow: /checkout.php
+Disallow: /dashboard.php
+
+# Block noisy query params that create duplicate content
+Disallow: /*?action=logout
+Disallow: /*?action=delete
+Disallow: /*?deleted=
+Disallow: /*?success=
+
+# Allow important public pages explicitly
+Allow: /index.php
+Allow: /shop.php
+Allow: /product.php
+Allow: /about.php
+Allow: /contact.php
+Allow: /assets/
+
+# --- Google-specific rules ---
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+
+# --- Googlebot Images ---
+User-agent: Googlebot-Image
+Allow: /uploads/
+Allow: /assets/
+
+# --- Bing ---
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+
+# --- Block bad bots ---
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# =========================================================
+# Sitemap location
+# =========================================================
+Sitemap: http://localhost/Ecommerice/sitemap.xml
